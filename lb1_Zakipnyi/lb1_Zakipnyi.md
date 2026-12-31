@@ -4,6 +4,10 @@
 
 <br>
 
+<img src="Дослідження1.png" width="500">
+<img src="Дослідження2.png" width="500">
+<img src="Дослідження3.png" width="500">
+
 ### Варіант 1, модель у середовищі NetLogo:
 [Traffic Grid](http://www.netlogoweb.org/launch#http://www.netlogoweb.org/assets/modelslib/Sample%20Models/Social%20Science/Traffic%20Grid.nlogo)
 
